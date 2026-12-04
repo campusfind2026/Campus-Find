@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CampusFind</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>CampusFind</h1>
+    <p>College Lost and Found Portal</p>
+
+    <h2>Report an Item</h2>
+
+    <input type="text" id="itemName" placeholder="Enter item name">
+
+    <input type="text" id="itemLocation" placeholder="Enter location">
+
+    <button onclick="addItem('Lost')">Report Lost Item</button>
+    <button onclick="addItem('Found')">Report Found Item</button>
+
+    <h2>Search Items</h2>
+    <input type="text" id="search" placeholder="Search item name">
+    <button onclick="searchItems()">Search</button>
+
+    <h2>Recently Reported Items</h2>
+    <div id="items"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
